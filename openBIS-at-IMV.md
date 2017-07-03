@@ -3,3 +3,5 @@ openBIS is an information management system developed to organise and analyse da
 In order to achieve this, a specific workflow, explained in these pages, had to be developed. The pages in this wiki describe each node in the graph below (MiSeq 1 and MiSeq 2 are described together).
 
 ![DMS computer network](https://github.com/medvir/DMS/raw/master/images/DMS_graph.png)
+
+Image available [here](https://github.com/medvir/DMS/tree/master/images).

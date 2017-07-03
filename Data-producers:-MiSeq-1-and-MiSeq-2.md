@@ -2,7 +2,7 @@ Each MiSeq sequencer is controlled by a computer running an old Windows version.
 
 - `YYMMDD` is the date as in 170703;
 - `M0abcd` corresponds to the machine name, so MiSeq 1 is `M01274` and MiSeq 2 is `M02081`;
-- `0efg` is unkown;
+- `0efg` is a counter of runs on the machine;
 - `hijkl` corresponds to the cartridge number used in the run.
 
 This unique way of defining a MiSeq run becomes important in registering, retrieving, and mapping the samples in openBIS.
@@ -11,7 +11,7 @@ This unique way of defining a MiSeq run becomes important in registering, retrie
 
 ### [`backup2nc.sh`](https://github.com/medvir/DMS/blob/master/MiSeqScripts/backup2nc.sh)
 
-This is triggered by a double-click on a desktop icon and starts an `rsync` to `virologysrv04` (the old _number cruncher_) and to `virologysrv10`, our backup server. These two machines are themselves backed up with Tivoli.
+This is triggered by a double-click on a desktop icon and starts an `rsync` to `virologysrv04` (the old _number cruncher_). Backup to `virologysrv10`, our backup server, starts automatically over Sunday night. These two machines are themselves backed up with Tivoli.
 
 ### [`SampleSheet2openBIS.sh`](https://github.com/medvir/DMS/blob/master/openBIS/SampleSheet2openBIS.sh)
 

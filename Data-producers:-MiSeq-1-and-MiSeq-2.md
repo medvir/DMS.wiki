@@ -19,7 +19,7 @@ Also triggered by another shortcut on the desktop, it performs a more complex ac
 
 First of all, it expects sample sheets created with one of the [templates](https://github.com/medvir/DMS/tree/master/Templates) present in the repo. These templates define if samples must be registered in openBIS and copied to `timavo`. The rule is that all samples by our group are registered in openBIS, and that all samples except resistance testing are copied to `timavo` for further analysis. 
 
-Then, based on the information found in the sample sheet, it registers samples in openBIS by syncing relevant files to the `datamover` server. See the [dedicated page]() on this matter.
+Then, based on the information found in the sample sheet, it registers samples in openBIS by syncing relevant files to the `datamover` server. See the [dedicated page](https://github.com/medvir/DMS/wiki/Samples-registration:-datamover) on this matter.
 
 ## cywgin shortcut from desktop icon
 

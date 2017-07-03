@@ -3,4 +3,4 @@ openBIS is an information management system developed to organise and analyse da
 In order to achieve this, a specific workflow, explained in these pages, had to be developed.
 
 
-![DMS computer network](DMS/images/DMS_graph.png)
+![DMS computer network](https://github.com/medvir/DMS/raw/master/images/DMS_graph.png)

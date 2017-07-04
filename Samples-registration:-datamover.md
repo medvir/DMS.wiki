@@ -1,4 +1,4 @@
-Our model in openBIS defines three sample types, listed here below ([here](xyz) a general overview of openBIS):
+Our model in openBIS defines three sample types, listed here below ([here](https://github.com/medvir/DMS/wiki/openBIS-at-IMV) a general overview of openBIS):
 
 1. `MISEQ_RUN`,
 2. `MISEQ_SAMPLE`: child of `MISEQ_RUN`,

@@ -47,7 +47,7 @@ would annotate sample 1.
 
 **Optional: a dataset file**
 
-`MISEQ_SAMPLE` also has a dataset, _i.e._, a fastq file can be copied into the directory and this will be available in openBIS.
+`MISEQ_SAMPLE` also has a dataset, _i.e._, a fastq file can be copied into the directory and this will be available in openBIS. A sample of type `MISEQ_RUN`, on the other hand, does not have datasets and all information is contained in the two properties files.
 
 **Touch the marker file**
 

@@ -23,5 +23,5 @@ Then, based on the information found in the sample sheet, it registers samples i
 
 ## cywgin shortcut from desktop icon
 
-As explained in this [question](https://stackoverflow.com/questions/12206190/cygwin-ssh-shortcut-from-windows-desktop) one has to create a shortcut on the desktop and then, in the "Property" field
-C:\cygwin\bin\mintty.exe -i /Cygwin-Terminal.ico /bin/bash -l -c "script_to_run.sh"
+As explained in this [question](https://stackoverflow.com/questions/12206190/cygwin-ssh-shortcut-from-windows-desktop) one has to create a shortcut on the desktop and then, in the "Property" field  
+`C:\cygwin\bin\mintty.exe -i /Cygwin-Terminal.ico /bin/bash -l -c "script_to_run.sh"`

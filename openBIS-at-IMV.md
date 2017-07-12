@@ -26,7 +26,7 @@ In our implementation we have three sample types:
 
 ### Dataset and attachments
 
-When a file must be saved into openBIS it can be *attached* to a sample or it can be added to it as dataset (see
+When a data file must be stored into openBIS it can be *attached* to a sample or it can be added to it as dataset (see
 [this FAQ](https://wiki-bsse.ethz.ch/display/bis/openBIS+FAQ#openBISFAQ-Whatisthedifferencebetweenattachmentsanddatasets?)
 to learn about the difference).
 

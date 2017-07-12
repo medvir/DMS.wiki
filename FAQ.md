@@ -32,7 +32,7 @@ Go to MISEQ_SAMPLE --> Data Sets --> click on the code --> click on the folder w
 
 ### How can I download multiple data files?
 
-The answer might be found [here](https://wiki-bsse.ethz.ch/display/openBISDoc/openBIS+User+Documentation#openBISUserDocumentation-DownloadingofdatausingCIFEX).
+The answer might be found in the openBIS documentation under [downloading of data using CIFEX](https://wiki-bsse.ethz.ch/display/openBISDoc/openBIS+User+Documentation#openBISUserDocumentation-DownloadingofdatausingCIFEX).
 
 ### What do I do if I get an error message?
 

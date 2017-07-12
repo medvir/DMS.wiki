@@ -8,7 +8,7 @@ In order to register this in openBIS, the script `SampleSheet2openBIS.sh` goes t
 
 ### Automatic registration of openBIS samples
 
-Let's assume that a run on MiSeq2 has been completed, named `170629_M02081_0219_000000000-B67GM`. The script on MiSeq2 will parse `/cygdrive/d/Illumina/MiSeqOutput/170629_M02081_0219_000000000-B67GM/Data/Intensities/BaseCalls/SampleSheet.csv' and it will find two samples, called exp1 and exp2, both belonging to project Metagenomics. The script will have to register three openBIS samples, one `MISEQ_RUN` and two `MISEQ_SAMPLE`. In order to do this, it will create on `datamover:/data/outgoing`, respectively, the following three directories
+Let's assume that a run on MiSeq2 has been completed, named `170629_M02081_0219_000000000-B67GM`. The script on MiSeq2 will parse `/cygdrive/d/Illumina/MiSeqOutput/170629_M02081_0219_000000000-B67GM/SampleSheet.csv` and it will find two samples, called exp1 and exp2, both belonging to project Metagenomics. The script will have to register three openBIS samples, one `MISEQ_RUN` and two `MISEQ_SAMPLE`. In order to do this, it will create on `datamover:/data/outgoing`, respectively, the following three directories
 
 - `170629_M02081_0219_000000000-B67GM_METAGENOMICS`,
 - `170629_M02081_0219_000000000-B67GM-1`,

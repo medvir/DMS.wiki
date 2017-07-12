@@ -4,7 +4,7 @@ This set of pages will serve as reference for all that concerns data management 
 
 Among others, an important goal for us was the possibility to automatically trigger the analysis pipeline for minority variants and save the results together with the raw data. In order to achieve this, a specific workflow, had to be developed. This wiki contains
 
-- a description of the general concept,
+- a [description](openBIS-at-IMV) of the general concept,
 - for each node in the graph below (MiSeq 1 and MiSeq 2 are lumped together) a page reporting its purpose and operations,
 - a page of [FAQ](FAQ).
 

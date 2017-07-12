@@ -26,6 +26,14 @@ Then go to the MiSeq computer where the run was sequenced and identify the root 
 Delete the hidden file `.UPLOADED_RUN` from this folder. Double-click on the desktop icon "backup2timavo" again,
 wait a few minutes and check in openBIS browser again.
 
+### How can I download a fastq file stored in openBIS?
+
+Go to MISEQ_SAMPLE --> Data Sets --> click on the code --> click on the folder with the sample identifier --> click on the fast.gz file
+
+### How can I download multiple data files?
+
+The answer might be found [here](https://wiki-bsse.ethz.ch/display/openBISDoc/openBIS+User+Documentation#openBISUserDocumentation-DownloadingofdatausingCIFEX).
+
 ### What do I do if I get an error message?
 
-_It depends on the error message._
+It depends on the error message.

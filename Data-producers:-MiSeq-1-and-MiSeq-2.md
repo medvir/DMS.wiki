@@ -3,7 +3,7 @@ Each MiSeq sequencer is controlled by a computer running an old Windows version.
 - `YYMMDD` is the date as in 170703;
 - `M0abcd` corresponds to the machine name, so MiSeq 1 is `M01274` and MiSeq 2 is `M02081`;
 - `0efg` is a counter of runs on each machine;
-- `hijkl` corresponds to the cartridge number used in the run.
+- `hijkl` corresponds to the cartridge name used in the run.
 
 This unique way of defining a MiSeq run becomes important in registering, retrieving, and mapping the samples in openBIS.
 

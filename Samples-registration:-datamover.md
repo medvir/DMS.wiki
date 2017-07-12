@@ -8,7 +8,7 @@ In order to register this in openBIS, the script `SampleSheet2openBIS.sh` goes t
 
 ### Automatic registration of openBIS samples
 
-Let's assume that a run on MiSeq2 has been completed, named `170629_M02081_0219_000000000-B67GM`. The script on MiSeq2 will parse `/cygdrive/d/Illumina/MiSeqOutput/170629_M02081_0219_000000000-B67GM/SampleSheet.csv` and it will find two samples, called exp1 and exp2, both belonging to project Metagenomics. The script will have to register three openBIS samples, one `MISEQ_RUN` and two `MISEQ_SAMPLE`. In order to do this, it will create on `datamover:/data/outgoing`, respectively, the following three directories
+Let's assume that a run on MiSeq2 has been completed, named `170629_M02081_0219_000000000-B67GM`. The script on MiSeq2 will parse `/cygdrive/d/Illumina/MiSeqOutput/170629_M02081_0219_000000000-B67GM/SampleSheet.csv` and it will find two samples, called pat1 and pat2, both belonging to project Metagenomics. The script will have to register three openBIS samples, one `MISEQ_RUN` and two `MISEQ_SAMPLE`. In order to do this, it will create on `datamover:/data/outgoing`, respectively, the following three directories
 
 - `170629_M02081_0219_000000000-B67GM_METAGENOMICS`,
 - `170629_M02081_0219_000000000-B67GM-1`,
@@ -34,7 +34,7 @@ would be used to register sample 1.
 This file defines the properties of the sample, as defined by our model in openBIS. For example, a `MISEQ_SAMPLE` can be annotated with a sample ID, sample name, sample well, indices, description and so on. For example,
 
     SAMPLE_ID=1
-    SAMPLE_NAME=exp1
+    SAMPLE_NAME=pat1
     SAMPLE_PLATE=
     SAMPLE_WELL=
     I7_INDEX_ID=N702
@@ -56,7 +56,7 @@ Finally, a file `.MARKER_is_finished_170629_M02081_0219_000000000-B67GM-1` must 
     ~/data/outgoing/170629_M02081_0219_000000000-B67GM-1/
     ~/data/outgoing/170629_M02081_0219_000000000-B67GM-1/sample.properties
     ~/data/outgoing/170629_M02081_0219_000000000-B67GM-1/dataset.properties
-    ~/data/outgoing/170629_M02081_0219_000000000-B67GM-1/exp1_S1_L001_R1_001.fastq.gz
+    ~/data/outgoing/170629_M02081_0219_000000000-B67GM-1/pat1_S1_L001_R1_001.fastq.gz
     ~/data/outgoing/.MARKER_is_finished_170629_M02081_0219_000000000-B67GM-1
 
 This will be short lived anyway: about every minute a worker scans `data/outgoing` and if the marker file is present it will move the entire directory to the dropbox and, if there are no mistakes, to openBIS.

@@ -16,7 +16,7 @@ by making concrete references to our implementation.
 
 The primary object in openBIS is a sample. While in common language a sample is a small quantity extracted from a whole or a
 specimen, in openBIS lingo a sample is anything that can be measured, analysed, annotated, described. In our implementation,
-for example, a MiSeq run is a sample. We annotate it with information taken from the sample sheet, like investigator name, chemistry used, phiX concentration and so on.
+for example, a MiSeq run is a sample. We annotate it with information taken from the sample sheet, like investigator name, chemistry used, phiX concentration and so on. A full list of properties can be found in the [metadata model](https://github.com/medvir/DMS/blob/master/openBIS/metadata_model.md).
 
 In our implementation we have three sample types:
 

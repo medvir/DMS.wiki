@@ -12,4 +12,6 @@ This wiki contains
 
 ![DMS computer network](https://github.com/medvir/DMS/raw/master/images/DMS_graph.png)
 
+IMV is tenant of nodes with name in black, while those whose name is in orange are not maintained by us.
+
 Image available [here](https://github.com/medvir/DMS/tree/master/images).

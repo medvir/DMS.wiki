@@ -10,7 +10,8 @@ start of some analysis pipelines for a subset of our sequencing samples.
 ## The concept
 
 In the following paragraphs, we will describe the basic concepts of openBIS starting from the simplest entity (sample) and
-by making concrete references to our implementation.
+by making concrete references to our implementation. Please also refer to openBIS
+[user documentation](https://wiki-bsse.ethz.ch/display/openBISDoc/openBIS+User+Documentation).
 
 ### Sample
 

@@ -22,13 +22,14 @@ run from MISEQ_RUNS. Then go to Trash and empty it selecting "Delete permanently
 register a sample with a name already present will result in an error.
 
 Then go to the MiSeq computer where the run was sequenced and identify the root folder of the run. This is
-`/cygdrive/d/Illumina/MiSeqOutput/YYMMDD-MiSeq_run_name` (in Cygwin, in Windows Explorer it is `D:\Illumina\...`).
+`/cygdrive/d/Illumina/MiSeqOutput/YYMMDD-MiSeq_run_name` (in Cygwin, while in Windows Explorer it is `D:\Illumina\...`).
 Delete the hidden file `.UPLOADED_RUN` from this folder. Double-click on the desktop icon "backup2timavo" again,
 wait a few minutes and check in openBIS browser again.
 
 ### How can I download a fastq file stored in openBIS?
 
-Go to MISEQ_SAMPLE --> Data Sets --> click on the code --> click on the folder with the sample identifier --> click on the fast.gz file
+Go to MISEQ_SAMPLE --> Data Sets --> click on the code --> click on the folder with the sample identifier --> click on the
+fastq.gz file
 
 ### How can I download multiple data files?
 

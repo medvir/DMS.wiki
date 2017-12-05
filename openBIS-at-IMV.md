@@ -36,7 +36,7 @@ annotated with sample ID (a number), sample name (the column "name" in the sampl
 a fastq file as its dataset.
 
 On the other hand, attachments are added to samples of type `RESISTANCE_TEST` after they are analysed, as described in the
-[pybis page](skdjfh).
+[pybis page](https://github.com/medvir/DMS/wiki/pybis-node:-nevoso).
 
 ### Experiments and projects
 
@@ -69,7 +69,7 @@ lingo, this linking is called _mapping_. We use links between two types of sampl
 - each RESISTANCE_TEST is child of a MISEQ_SAMPLE (this applies to project RESISTANCE only).
 
 The relationship between RESISTANCE_TEST and MISEQ_SAMPLE is used to automatically analyse the fastq files with MinVar and
-attach the results (see [pybis page](kjhdgf) for more info).
+attach the results (see [pybis page](https://github.com/medvir/DMS/wiki/pybis-node:-nevoso) for more info).
 
 ***
 

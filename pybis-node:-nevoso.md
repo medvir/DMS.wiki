@@ -18,7 +18,7 @@ a mapping of all samples found in our space.
 
 When launched, the script will look for a token and, if not found, it will ask for the password. Once a connection is
 established, the token is saved and it is valid for a certain period of time (probably 24 hours). If the token is used
-again during this period, its validity is extended
+again during this period, its validity is extended.
 
 ### Mapping
 

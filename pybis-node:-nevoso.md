@@ -32,3 +32,7 @@ necessarily, `170623_M02081_0218_000000000-B4CPG_RESISTANCE` if we are in projec
 Once the mapping is finished, the scripts continues with the analysis. First, it lists all samples in experiment
 RESISTANCE_TEST. For each sample, then, it retrieve its parent (that will be of type MISEQ_SAMPLE), downloads the dataset
 and runs MinVar. Finally, it attaches MinVar results to the RESISTANCE_TEST sample.
+
+### v3seq analysis
+
+On HIV-1 samples, [v3seq](https://github.com/ozagordi/v3seq) is invoked too.

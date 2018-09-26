@@ -15,7 +15,7 @@ This executes a backup to `virologysrv10`, our backup server, that is triggered 
 
 ### [`SampleSheet2openBIS.sh`](https://github.com/medvir/DMS/blob/master/openBIS/SampleSheet2openBIS.sh)
 
-Also triggered by another shortcut on the desktop, it performs a more complex action.
+Triggered by a shortcut on the desktop, it performs a more complex action.
 
 First of all, it expects sample sheets created with one of the [templates](https://github.com/medvir/DMS/tree/master/Templates) present in the repo. These templates define if samples must be registered in openBIS and copied to `timavo`. The rule is that all samples by our group are registered in openBIS, and that all samples except resistance testing are copied to `timavo` for further analysis. 
 

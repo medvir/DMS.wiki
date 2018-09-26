@@ -9,9 +9,9 @@ This unique way of defining a MiSeq run becomes important in registering, retrie
 
 ## Scripts present
 
-### [`backup2nc.sh`](https://github.com/medvir/DMS/blob/master/MiSeqScripts/backup2nc.sh)
+### [`backup_script.sh`](https://github.com/medvir/DMS/blob/master/MiSeqScripts/backup_script.sh)
 
-This is triggered by a double-click on a desktop icon and starts an `rsync` to `virologysrv04` (the old _number cruncher_). Backup to `virologysrv10`, our backup server, starts automatically every Sunday night. These two machines are themselves backed up with Tivoli.
+This executes a backup to `virologysrv10`, our backup server, that is triggered with a cronjob starts automatically every Sunday night. This machine is itself backed up with Tivoli.
 
 ### [`SampleSheet2openBIS.sh`](https://github.com/medvir/DMS/blob/master/openBIS/SampleSheet2openBIS.sh)
 

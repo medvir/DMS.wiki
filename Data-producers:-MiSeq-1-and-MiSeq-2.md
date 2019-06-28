@@ -13,6 +13,12 @@ This unique way of defining a MiSeq run becomes important in registering, retrie
 
 This executes a backup to `virologysrv10`, our backup server, that is triggered with a cronjob starts automatically every Sunday night. This machine is itself backed up with Tivoli.
 
+To setup the cronjob the file `BackupScripts⁩/backup_cronjob` needs to be copied to the sbsuser's home directory:  
+MiSeq1: `/cygwin/home/sbsuser/`  
+MiSeq2: `/cygwin64/home/sbsuser/`  
+
+**The log file must be checked before deleting old runs** (`/cygdrive/c/Users/sbsuser/DMS/BackupScripts/backup.log`).
+
 ### [`SampleSheet2openBIS.sh`](https://github.com/medvir/DMS/blob/master/openBIS/SampleSheet2openBIS.sh)
 
 Triggered by a shortcut on the desktop, it performs a more complex action.
@@ -25,3 +31,8 @@ Then, based on the information found in the sample sheet, it registers samples i
 
 As explained in this [question](https://stackoverflow.com/questions/12206190/cygwin-ssh-shortcut-from-windows-desktop) one has to create a shortcut on the desktop and then, in the "Property" field  
 `C:\cygwin\bin\mintty.exe -i /Cygwin-Terminal.ico /bin/bash -l -c "script_to_run.sh"`
+
+In our case it's (same for MiSeq1 and MiSeq2):  
+`C:\cygwin64\bin\mintty.exe -e /bin/sh -l -c ' /cygdrive/c/Users/sbsuser/DMS/openBIS/SampleSheet2openBIS.sh &>> /cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log'`  
+
+For troubleshooting, the log file (`/cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log`) can be checked.

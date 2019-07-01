@@ -13,9 +13,11 @@ This unique way of defining a MiSeq run becomes important in registering, retrie
 
 This executes a backup to `virologysrv10`, our backup server, that is triggered with a cronjob starts automatically every Sunday night. This machine is itself backed up with Tivoli.
 
-To setup the cronjob the file `BackupScripts⁩/backup_cronjob` needs to be copied to the sbsuser's home directory:  
+To setup the cronjob, the file `BackupScripts⁩/backup_cronjob` needs to be copied to the sbsuser's home directory:  
 MiSeq1: `/cygwin/home/sbsuser/`  
 MiSeq2: `/cygwin64/home/sbsuser/`  
+
+Run `crontab backup_cronjob` from within cygwin to replace the current crontab. Verify if it worked by listing the crontabs with `crontab -l`.
 
 **The log file must be checked before deleting old runs** (`/cygdrive/c/Users/sbsuser/DMS/BackupScripts/backup.log`).
 

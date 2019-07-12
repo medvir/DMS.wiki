@@ -19,7 +19,7 @@ MiSeq2: `/cygwin64/home/sbsuser/`
 
 Run `crontab backup_cronjob` from within cygwin to replace the current crontab. Verify if it worked by listing the crontabs with `crontab -l`.
 
-**The log file must be checked before deleting old runs** (`/cygdrive/c/Users/sbsuser/DMS/BackupScripts/backup.log`).
+**The log files must be checked before deleting old runs** (`/cygdrive/c/Users/sbsuser/DMS/BackupScripts/backup.log` and `backup.err`).
 
 ### [`SampleSheet2openBIS.sh`](https://github.com/medvir/DMS/blob/master/openBIS/SampleSheet2openBIS.sh)
 
@@ -37,4 +37,4 @@ As explained in this [question](https://stackoverflow.com/questions/12206190/cyg
 In our case it's (same for MiSeq1 and MiSeq2):  
 `C:\cygwin64\bin\mintty.exe -e /bin/sh -l -c ' /cygdrive/c/Users/sbsuser/DMS/openBIS/SampleSheet2openBIS.sh'`  
 
-For troubleshooting, the log file (`/cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log`) can be checked.
+For troubleshooting, the log files (`/cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log` and `backup2timavo.err`) can be checked.

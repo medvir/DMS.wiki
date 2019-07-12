@@ -35,6 +35,6 @@ As explained in this [question](https://stackoverflow.com/questions/12206190/cyg
 `C:\cygwin\bin\mintty.exe -i /Cygwin-Terminal.ico /bin/bash -l -c "script_to_run.sh"`
 
 In our case it's (same for MiSeq1 and MiSeq2):  
-`C:\cygwin64\bin\mintty.exe -e /bin/sh -l -c ' /cygdrive/c/Users/sbsuser/DMS/openBIS/SampleSheet2openBIS.sh &>> /cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log'`  
+`C:\cygwin64\bin\mintty.exe -e /bin/sh -l -c ' /cygdrive/c/Users/sbsuser/DMS/openBIS/SampleSheet2openBIS.sh'`  
 
 For troubleshooting, the log file (`/cygdrive/c/Users/sbsuser/DMS/openBIS/backup2timavo.log`) can be checked.
